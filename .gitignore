@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+# FreeCAD documents & backups — regenerable outputs; PDFs/PNGs kept as samples
+*.FCStd
+*.FCBak
+.DS_Store
